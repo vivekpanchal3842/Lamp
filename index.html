@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glow - Premium Login</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="background-glow"></div>
+
+    <header>
+        <h2 class="logo">GLOW<span>.</span></h2>
+        <p>LIGHT UP YOUR WORLD</p>
+    </header>
+
+    <main class="container">
+
+        <section class="lamp-section">
+            <div class="lamp" id="lamp">
+                <div class="wire"></div>
+                <div class="shade"></div>
+                <div class="bulb"></div>
+                <div class="light"></div>
+            </div>
+
+            <h1>WELCOME TO <span>GLOW</span></h1>
+            <p class="tagline">Where elegance meets technology.</p>
+
+            <button id="switch">TURN ON LIGHT</button>
+        </section>
+
+        <section class="login-box" id="loginBox">
+
+            <div class="login-icon">✦</div>
+
+            <h2>Welcome Back</h2>
+            <p class="subtitle">Enter your details to access your account.</p>
+
+            <form id="loginForm">
+
+                <label>Email Address</label>
+                <input type="email" placeholder="Enter your email" required>
+
+                <label>Password</label>
+                <input type="password" placeholder="Enter your password" required>
+
+                <div class="options">
+                    <label class="remember">
+                        <input type="checkbox">
+                        Remember me
+                    </label>
+
+                    <a href="#">Forgot password?</a>
+                </div>
+
+                <button type="submit" class="login-btn">
+                    SIGN IN <span>→</span>
+                </button>
+
+            </form>
+
+            <div class="divider">OR</div>
+
+            <p class="signup">
+                Don't have an account? <a href="#">Create Account</a>
+            </p>
+
+            <p id="message"></p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        © 2026 GLOW STUDIO | DESIGNED WITH PASSION
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
